@@ -1,0 +1,35 @@
+# AI Employee Vault — Security-first .gitignore
+# NEVER sync credentials, tokens, or browser sessions
+
+# ── Secrets (NEVER sync) ──────────────────────────
+secrets/
+*.env
+*.json
+!.mcp.json
+
+# ── Browser sessions ──────────────────────────────
+*_session/
+whatsapp_session/
+
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ── Temp / diagnostic files ───────────────────────
+*.tmp
+diagnose_*.py
+ralph_task_*.json
+*.log
+
+# ── OS files ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

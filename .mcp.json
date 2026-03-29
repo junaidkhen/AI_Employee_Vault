@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "E:\\Junaid\\Hackathon-0\\AI_Employee_Vault"
+      ]
+    },
+    "playwright": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    },
+    "email": {
+      "command": "python",
+      "args": [
+        "E:\\Junaid\\Hackathon-0\\AI_Employee_Vault\\mcp_servers\\email_mcp\\email_server.py"
+      ]
+    },
+    "odoo": {
+      "command": "python",
+      "args": [
+        "E:\\Junaid\\Hackathon-0\\AI_Employee_Vault\\mcp_servers\\odoo_mcp\\odoo_server.py"
+      ]
+    }
+  }
+}

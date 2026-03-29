@@ -1,0 +1,20 @@
+# AI Employee Vault — Python Dependencies
+
+# Gmail API
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.0.0
+
+# Filesystem watching
+watchdog>=3.0.0
+
+# Playwright (browser automation)
+playwright>=1.40.0
+
+# MCP server
+mcp>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
